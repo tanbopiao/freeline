@@ -139,9 +139,12 @@ See [wiki](https://github.com/alibaba/freeline/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%
 ## License
 BSD3 License
 
+---
 
+## 保存说明（tanbopiao 保存线收编）
 
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
 
-
-
-
+- 上游：alibaba/freeline（未归档，末次提交 2020-05）
+- 许可：BSD-3-Clause（归外，可按许可对外服务）
+- 保存定位：架构深读素材
