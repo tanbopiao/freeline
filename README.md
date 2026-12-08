@@ -150,3 +150,9 @@ BSD3 License
 - 保存定位：架构深读素材
 - 保存价值：Android 增量构建方案样本：构建缓存与热替换设计参照
 - 利用方案：深读（增量编译与缓存失效）；考题已提炼
+
+
+## Preservation note
+
+This repository is a preservation fork of alibaba/freeline. The upstream project has been inactive for an extended period; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
